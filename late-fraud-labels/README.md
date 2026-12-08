@@ -112,4 +112,6 @@ python summarise.py
 - Chen et al., [Delayed Feedback Modeling via Label Correction](https://arxiv.org/abs/2202.06472)
 - [Instance Incremental vs. Batch Learning in Delayed Label Environments](https://arxiv.org/abs/2409.10111), on fraud detection
 
-Built with help from Claude (Anthropic) for the code and analysis. Not affiliated with Razorpay.
+Not affiliated with Razorpay.
+## Author
+  **Arushi**
