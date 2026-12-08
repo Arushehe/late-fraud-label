@@ -1,0 +1,463 @@
+method,mean_delay,never,seed,alerts,day,fraud,caught,fraud_s1,caught_s1,fraud_s2,caught_s2,fraud_s3,caught_s3
+Instant labels (ceiling),0,0.0,0,100,105,108,93,7,3,62,55,39,35
+Instant labels (ceiling),0,0.0,0,100,106,105,87,6,3,65,60,34,24
+Instant labels (ceiling),0,0.0,0,100,107,88,78,3,2,57,54,28,22
+Instant labels (ceiling),0,0.0,0,100,108,90,83,5,5,59,56,26,22
+Instant labels (ceiling),0,0.0,0,100,109,75,70,5,5,41,38,29,27
+Instant labels (ceiling),0,0.0,0,100,110,77,69,6,6,42,40,29,23
+Instant labels (ceiling),0,0.0,0,100,111,73,69,5,4,47,44,21,21
+Instant labels (ceiling),0,0.0,0,100,112,73,64,7,7,46,39,20,18
+Instant labels (ceiling),0,0.0,0,100,113,76,71,5,5,49,46,22,20
+Instant labels (ceiling),0,0.0,0,100,114,72,62,11,11,44,36,17,15
+Instant labels (ceiling),0,0.0,0,100,115,88,82,6,6,50,48,32,28
+Instant labels (ceiling),0,0.0,0,100,116,93,85,4,3,61,58,28,24
+Instant labels (ceiling),0,0.0,0,100,117,88,77,3,3,62,53,23,21
+Instant labels (ceiling),0,0.0,0,100,118,84,74,1,1,48,46,35,27
+Instant labels (ceiling),0,0.0,0,100,119,73,65,2,2,42,38,29,25
+Instant labels (ceiling),0,0.0,0,100,120,90,85,7,7,56,53,27,25
+Instant labels (ceiling),0,0.0,0,100,121,82,74,11,11,40,36,31,27
+Instant labels (ceiling),0,0.0,0,100,122,85,75,3,2,52,46,30,27
+Instant labels (ceiling),0,0.0,0,100,123,110,91,7,4,71,60,32,27
+Instant labels (ceiling),0,0.0,0,100,124,87,82,5,5,49,46,33,31
+Instant labels (ceiling),0,0.0,0,100,125,85,79,4,3,52,49,29,27
+Ignore the delay,7,0.0,0,100,105,108,79,7,5,62,42,39,32
+Ignore the delay,7,0.0,0,100,106,105,73,6,4,65,45,34,24
+Ignore the delay,7,0.0,0,100,107,88,69,3,3,57,43,28,23
+Ignore the delay,7,0.0,0,100,108,90,70,5,5,59,43,26,22
+Ignore the delay,7,0.0,0,100,109,75,61,5,4,41,31,29,26
+Ignore the delay,7,0.0,0,100,110,77,63,6,5,42,33,29,25
+Ignore the delay,7,0.0,0,100,111,73,62,5,4,47,38,21,20
+Ignore the delay,7,0.0,0,100,112,73,60,7,7,46,35,20,18
+Ignore the delay,7,0.0,0,100,113,76,59,5,5,49,36,22,18
+Ignore the delay,7,0.0,0,100,114,72,54,11,11,44,29,17,14
+Ignore the delay,7,0.0,0,100,115,88,71,6,5,50,39,32,27
+Ignore the delay,7,0.0,0,100,116,93,64,4,3,61,37,28,24
+Ignore the delay,7,0.0,0,100,117,88,64,3,2,62,41,23,21
+Ignore the delay,7,0.0,0,100,118,84,64,1,1,48,36,35,27
+Ignore the delay,7,0.0,0,100,119,73,54,2,2,42,34,29,18
+Ignore the delay,7,0.0,0,100,120,90,72,7,7,56,42,27,23
+Ignore the delay,7,0.0,0,100,121,82,67,11,10,40,32,31,25
+Ignore the delay,7,0.0,0,100,122,85,70,3,3,52,40,30,27
+Ignore the delay,7,0.0,0,100,123,110,72,7,5,71,40,32,27
+Ignore the delay,7,0.0,0,100,124,87,68,5,5,49,35,33,28
+Ignore the delay,7,0.0,0,100,125,85,67,4,3,52,39,29,25
+Wait for labels,7,0.0,0,100,105,108,80,7,6,62,41,39,33
+Wait for labels,7,0.0,0,100,106,105,71,6,5,65,42,34,24
+Wait for labels,7,0.0,0,100,107,88,66,3,1,57,42,28,23
+Wait for labels,7,0.0,0,100,108,90,70,5,5,59,43,26,22
+Wait for labels,7,0.0,0,100,109,75,60,5,4,41,30,29,26
+Wait for labels,7,0.0,0,100,110,77,60,6,5,42,30,29,25
+Wait for labels,7,0.0,0,100,111,73,63,5,4,47,38,21,21
+Wait for labels,7,0.0,0,100,112,73,58,7,7,46,34,20,17
+Wait for labels,7,0.0,0,100,113,76,61,5,5,49,38,22,18
+Wait for labels,7,0.0,0,100,114,72,55,11,10,44,30,17,15
+Wait for labels,7,0.0,0,100,115,88,67,6,6,50,34,32,27
+Wait for labels,7,0.0,0,100,116,93,66,4,3,61,39,28,24
+Wait for labels,7,0.0,0,100,117,88,67,3,2,62,45,23,20
+Wait for labels,7,0.0,0,100,118,84,65,1,1,48,38,35,26
+Wait for labels,7,0.0,0,100,119,73,62,2,2,42,37,29,23
+Wait for labels,7,0.0,0,100,120,90,74,7,7,56,43,27,24
+Wait for labels,7,0.0,0,100,121,82,68,11,11,40,32,31,25
+Wait for labels,7,0.0,0,100,122,85,67,3,3,52,38,30,26
+Wait for labels,7,0.0,0,100,123,110,75,7,5,71,43,32,27
+Wait for labels,7,0.0,0,100,124,87,65,5,5,49,32,33,28
+Wait for labels,7,0.0,0,100,125,85,66,4,4,52,37,29,25
+Correct for missing labels,7,0.0,0,100,105,108,78,7,6,62,39,39,33
+Correct for missing labels,7,0.0,0,100,106,105,73,6,5,65,44,34,24
+Correct for missing labels,7,0.0,0,100,107,88,64,3,1,57,41,28,22
+Correct for missing labels,7,0.0,0,100,108,90,70,5,5,59,43,26,22
+Correct for missing labels,7,0.0,0,100,109,75,61,5,4,41,31,29,26
+Correct for missing labels,7,0.0,0,100,110,77,62,6,5,42,32,29,25
+Correct for missing labels,7,0.0,0,100,111,73,62,5,4,47,37,21,21
+Correct for missing labels,7,0.0,0,100,112,73,60,7,7,46,36,20,17
+Correct for missing labels,7,0.0,0,100,113,76,59,5,5,49,36,22,18
+Correct for missing labels,7,0.0,0,100,114,72,55,11,11,44,30,17,14
+Correct for missing labels,7,0.0,0,100,115,88,70,6,4,50,38,32,28
+Correct for missing labels,7,0.0,0,100,116,93,64,4,2,61,38,28,24
+Correct for missing labels,7,0.0,0,100,117,88,66,3,3,62,42,23,21
+Correct for missing labels,7,0.0,0,100,118,84,65,1,1,48,38,35,26
+Correct for missing labels,7,0.0,0,100,119,73,58,2,2,42,35,29,21
+Correct for missing labels,7,0.0,0,100,120,90,72,7,7,56,42,27,23
+Correct for missing labels,7,0.0,0,100,121,82,68,11,11,40,32,31,25
+Correct for missing labels,7,0.0,0,100,122,85,66,3,3,52,37,30,26
+Correct for missing labels,7,0.0,0,100,123,110,75,7,5,71,43,32,27
+Correct for missing labels,7,0.0,0,100,124,87,66,5,5,49,33,33,28
+Correct for missing labels,7,0.0,0,100,125,85,68,4,4,52,38,29,26
+Feed back reviewed alerts,7,0.0,0,100,105,108,87,7,5,62,47,39,35
+Feed back reviewed alerts,7,0.0,0,100,106,105,83,6,4,65,53,34,26
+Feed back reviewed alerts,7,0.0,0,100,107,88,69,3,3,57,43,28,23
+Feed back reviewed alerts,7,0.0,0,100,108,90,75,5,4,59,49,26,22
+Feed back reviewed alerts,7,0.0,0,100,109,75,63,5,4,41,32,29,27
+Feed back reviewed alerts,7,0.0,0,100,110,77,63,6,5,42,33,29,25
+Feed back reviewed alerts,7,0.0,0,100,111,73,64,5,4,47,39,21,21
+Feed back reviewed alerts,7,0.0,0,100,112,73,63,7,7,46,38,20,18
+Feed back reviewed alerts,7,0.0,0,100,113,76,61,5,5,49,36,22,20
+Feed back reviewed alerts,7,0.0,0,100,114,72,56,11,11,44,30,17,15
+Feed back reviewed alerts,7,0.0,0,100,115,88,74,6,6,50,39,32,29
+Feed back reviewed alerts,7,0.0,0,100,116,93,70,4,3,61,44,28,23
+Feed back reviewed alerts,7,0.0,0,100,117,88,71,3,2,62,48,23,21
+Feed back reviewed alerts,7,0.0,0,100,118,84,66,1,1,48,36,35,29
+Feed back reviewed alerts,7,0.0,0,100,119,73,63,2,2,42,37,29,24
+Feed back reviewed alerts,7,0.0,0,100,120,90,78,7,6,56,48,27,24
+Feed back reviewed alerts,7,0.0,0,100,121,82,69,11,11,40,31,31,27
+Feed back reviewed alerts,7,0.0,0,100,122,85,74,3,3,52,44,30,27
+Feed back reviewed alerts,7,0.0,0,100,123,110,82,7,5,71,50,32,27
+Feed back reviewed alerts,7,0.0,0,100,124,87,72,5,5,49,37,33,30
+Feed back reviewed alerts,7,0.0,0,100,125,85,71,4,4,52,40,29,27
+Feed back + probe terminals,7,0.0,0,100,105,108,83,7,3,62,45,39,35
+Feed back + probe terminals,7,0.0,0,100,106,105,79,6,4,65,51,34,24
+Feed back + probe terminals,7,0.0,0,100,107,88,69,3,3,57,43,28,23
+Feed back + probe terminals,7,0.0,0,100,108,90,76,5,5,59,49,26,22
+Feed back + probe terminals,7,0.0,0,100,109,75,63,5,4,41,32,29,27
+Feed back + probe terminals,7,0.0,0,100,110,77,64,6,5,42,34,29,25
+Feed back + probe terminals,7,0.0,0,100,111,73,64,5,4,47,40,21,20
+Feed back + probe terminals,7,0.0,0,100,112,73,62,7,7,46,38,20,17
+Feed back + probe terminals,7,0.0,0,100,113,76,60,5,5,49,35,22,20
+Feed back + probe terminals,7,0.0,0,100,114,72,54,11,11,44,28,17,15
+Feed back + probe terminals,7,0.0,0,100,115,88,72,6,6,50,38,32,28
+Feed back + probe terminals,7,0.0,0,100,116,93,70,4,2,61,45,28,23
+Feed back + probe terminals,7,0.0,0,100,117,88,71,3,2,62,48,23,21
+Feed back + probe terminals,7,0.0,0,100,118,84,66,1,1,48,36,35,29
+Feed back + probe terminals,7,0.0,0,100,119,73,62,2,2,42,37,29,23
+Feed back + probe terminals,7,0.0,0,100,120,90,75,7,6,56,45,27,24
+Feed back + probe terminals,7,0.0,0,100,121,82,68,11,10,40,31,31,27
+Feed back + probe terminals,7,0.0,0,100,122,85,72,3,3,52,42,30,27
+Feed back + probe terminals,7,0.0,0,100,123,110,80,7,4,71,50,32,26
+Feed back + probe terminals,7,0.0,0,100,124,87,69,5,4,49,36,33,29
+Feed back + probe terminals,7,0.0,0,100,125,85,69,4,3,52,39,29,27
+Diagnostic: perfect training labels,7,0.0,0,100,105,108,78,7,6,62,38,39,34
+Diagnostic: perfect training labels,7,0.0,0,100,106,105,73,6,5,65,44,34,24
+Diagnostic: perfect training labels,7,0.0,0,100,107,88,68,3,3,57,42,28,23
+Diagnostic: perfect training labels,7,0.0,0,100,108,90,70,5,5,59,43,26,22
+Diagnostic: perfect training labels,7,0.0,0,100,109,75,61,5,4,41,31,29,26
+Diagnostic: perfect training labels,7,0.0,0,100,110,77,61,6,6,42,30,29,25
+Diagnostic: perfect training labels,7,0.0,0,100,111,73,63,5,4,47,38,21,21
+Diagnostic: perfect training labels,7,0.0,0,100,112,73,59,7,7,46,34,20,18
+Diagnostic: perfect training labels,7,0.0,0,100,113,76,59,5,5,49,36,22,18
+Diagnostic: perfect training labels,7,0.0,0,100,114,72,53,11,11,44,28,17,14
+Diagnostic: perfect training labels,7,0.0,0,100,115,88,74,6,6,50,40,32,28
+Diagnostic: perfect training labels,7,0.0,0,100,116,93,64,4,3,61,37,28,24
+Diagnostic: perfect training labels,7,0.0,0,100,117,88,66,3,3,62,42,23,21
+Diagnostic: perfect training labels,7,0.0,0,100,118,84,65,1,1,48,37,35,27
+Diagnostic: perfect training labels,7,0.0,0,100,119,73,59,2,2,42,35,29,22
+Diagnostic: perfect training labels,7,0.0,0,100,120,90,74,7,7,56,43,27,24
+Diagnostic: perfect training labels,7,0.0,0,100,121,82,68,11,11,40,32,31,25
+Diagnostic: perfect training labels,7,0.0,0,100,122,85,67,3,3,52,37,30,27
+Diagnostic: perfect training labels,7,0.0,0,100,123,110,74,7,5,71,42,32,27
+Diagnostic: perfect training labels,7,0.0,0,100,124,87,68,5,5,49,34,33,29
+Diagnostic: perfect training labels,7,0.0,0,100,125,85,68,4,4,52,38,29,26
+Diagnostic: perfect history features,7,0.0,0,100,105,108,94,7,5,62,55,39,34
+Diagnostic: perfect history features,7,0.0,0,100,106,105,88,6,3,65,60,34,25
+Diagnostic: perfect history features,7,0.0,0,100,107,88,79,3,3,57,54,28,22
+Diagnostic: perfect history features,7,0.0,0,100,108,90,83,5,5,59,56,26,22
+Diagnostic: perfect history features,7,0.0,0,100,109,75,69,5,5,41,37,29,27
+Diagnostic: perfect history features,7,0.0,0,100,110,77,69,6,6,42,40,29,23
+Diagnostic: perfect history features,7,0.0,0,100,111,73,70,5,5,47,44,21,21
+Diagnostic: perfect history features,7,0.0,0,100,112,73,63,7,7,46,39,20,17
+Diagnostic: perfect history features,7,0.0,0,100,113,76,71,5,5,49,46,22,20
+Diagnostic: perfect history features,7,0.0,0,100,114,72,63,11,11,44,37,17,15
+Diagnostic: perfect history features,7,0.0,0,100,115,88,81,6,6,50,47,32,28
+Diagnostic: perfect history features,7,0.0,0,100,116,93,82,4,3,61,58,28,21
+Diagnostic: perfect history features,7,0.0,0,100,117,88,77,3,3,62,53,23,21
+Diagnostic: perfect history features,7,0.0,0,100,118,84,73,1,1,48,46,35,26
+Diagnostic: perfect history features,7,0.0,0,100,119,73,63,2,2,42,38,29,23
+Diagnostic: perfect history features,7,0.0,0,100,120,90,84,7,7,56,53,27,24
+Diagnostic: perfect history features,7,0.0,0,100,121,82,74,11,11,40,36,31,27
+Diagnostic: perfect history features,7,0.0,0,100,122,85,74,3,1,52,47,30,26
+Diagnostic: perfect history features,7,0.0,0,100,123,110,90,7,4,71,59,32,27
+Diagnostic: perfect history features,7,0.0,0,100,124,87,81,5,5,49,46,33,30
+Diagnostic: perfect history features,7,0.0,0,100,125,85,79,4,3,52,49,29,27
+Ignore the delay,30,0.0,0,100,105,108,55,7,6,62,17,39,32
+Ignore the delay,30,0.0,0,100,106,105,52,6,5,65,24,34,23
+Ignore the delay,30,0.0,0,100,107,88,45,3,3,57,22,28,20
+Ignore the delay,30,0.0,0,100,108,90,50,5,5,59,24,26,21
+Ignore the delay,30,0.0,0,100,109,75,43,5,4,41,14,29,25
+Ignore the delay,30,0.0,0,100,110,77,43,6,5,42,13,29,25
+Ignore the delay,30,0.0,0,100,111,73,47,5,4,47,23,21,20
+Ignore the delay,30,0.0,0,100,112,73,42,7,7,46,20,20,15
+Ignore the delay,30,0.0,0,100,113,76,43,5,5,49,19,22,19
+Ignore the delay,30,0.0,0,100,114,72,38,11,10,44,15,17,13
+Ignore the delay,30,0.0,0,100,115,88,51,6,5,50,19,32,27
+Ignore the delay,30,0.0,0,100,116,93,40,4,2,61,16,28,22
+Ignore the delay,30,0.0,0,100,117,88,49,3,3,62,26,23,20
+Ignore the delay,30,0.0,0,100,118,84,51,1,1,48,24,35,26
+Ignore the delay,30,0.0,0,100,119,73,44,2,2,42,21,29,21
+Ignore the delay,30,0.0,0,100,120,90,56,7,5,56,29,27,22
+Ignore the delay,30,0.0,0,100,121,82,51,11,9,40,18,31,24
+Ignore the delay,30,0.0,0,100,122,85,48,3,2,52,21,30,25
+Ignore the delay,30,0.0,0,100,123,110,59,7,4,71,29,32,26
+Ignore the delay,30,0.0,0,100,124,87,56,5,5,49,24,33,27
+Ignore the delay,30,0.0,0,100,125,85,50,4,3,52,22,29,25
+Wait for labels,30,0.0,0,100,105,108,55,7,6,62,15,39,34
+Wait for labels,30,0.0,0,100,106,105,54,6,6,65,25,34,23
+Wait for labels,30,0.0,0,100,107,88,43,3,1,57,22,28,20
+Wait for labels,30,0.0,0,100,108,90,47,5,5,59,21,26,21
+Wait for labels,30,0.0,0,100,109,75,45,5,4,41,15,29,26
+Wait for labels,30,0.0,0,100,110,77,42,6,6,42,12,29,24
+Wait for labels,30,0.0,0,100,111,73,42,5,4,47,18,21,20
+Wait for labels,30,0.0,0,100,112,73,40,7,6,46,19,20,15
+Wait for labels,30,0.0,0,100,113,76,42,5,5,49,18,22,19
+Wait for labels,30,0.0,0,100,114,72,39,11,11,44,15,17,13
+Wait for labels,30,0.0,0,100,115,88,56,6,5,50,24,32,27
+Wait for labels,30,0.0,0,100,116,93,41,4,3,61,15,28,23
+Wait for labels,30,0.0,0,100,117,88,51,3,3,62,26,23,22
+Wait for labels,30,0.0,0,100,118,84,52,1,1,48,25,35,26
+Wait for labels,30,0.0,0,100,119,73,43,2,2,42,20,29,21
+Wait for labels,30,0.0,0,100,120,90,56,7,6,56,28,27,22
+Wait for labels,30,0.0,0,100,121,82,49,11,9,40,16,31,24
+Wait for labels,30,0.0,0,100,122,85,52,3,3,52,23,30,26
+Wait for labels,30,0.0,0,100,123,110,57,7,6,71,25,32,26
+Wait for labels,30,0.0,0,100,124,87,61,5,5,49,29,33,27
+Wait for labels,30,0.0,0,100,125,85,50,4,3,52,24,29,23
+Correct for missing labels,30,0.0,0,100,105,108,53,7,5,62,15,39,33
+Correct for missing labels,30,0.0,0,100,106,105,54,6,5,65,26,34,23
+Correct for missing labels,30,0.0,0,100,107,88,43,3,1,57,22,28,20
+Correct for missing labels,30,0.0,0,100,108,90,50,5,5,59,23,26,22
+Correct for missing labels,30,0.0,0,100,109,75,45,5,4,41,16,29,25
+Correct for missing labels,30,0.0,0,100,110,77,43,6,5,42,13,29,25
+Correct for missing labels,30,0.0,0,100,111,73,44,5,4,47,20,21,20
+Correct for missing labels,30,0.0,0,100,112,73,41,7,7,46,19,20,15
+Correct for missing labels,30,0.0,0,100,113,76,44,5,5,49,20,22,19
+Correct for missing labels,30,0.0,0,100,114,72,39,11,10,44,15,17,14
+Correct for missing labels,30,0.0,0,100,115,88,55,6,6,50,22,32,27
+Correct for missing labels,30,0.0,0,100,116,93,43,4,3,61,18,28,22
+Correct for missing labels,30,0.0,0,100,117,88,51,3,2,62,27,23,22
+Correct for missing labels,30,0.0,0,100,118,84,51,1,1,48,24,35,26
+Correct for missing labels,30,0.0,0,100,119,73,44,2,2,42,21,29,21
+Correct for missing labels,30,0.0,0,100,120,90,56,7,5,56,29,27,22
+Correct for missing labels,30,0.0,0,100,121,82,51,11,9,40,17,31,25
+Correct for missing labels,30,0.0,0,100,122,85,49,3,3,52,21,30,25
+Correct for missing labels,30,0.0,0,100,123,110,57,7,4,71,27,32,26
+Correct for missing labels,30,0.0,0,100,124,87,61,5,5,49,29,33,27
+Correct for missing labels,30,0.0,0,100,125,85,52,4,3,52,25,29,24
+Feed back reviewed alerts,30,0.0,0,100,105,108,63,7,6,62,23,39,34
+Feed back reviewed alerts,30,0.0,0,100,106,105,60,6,4,65,29,34,27
+Feed back reviewed alerts,30,0.0,0,100,107,88,45,3,3,57,17,28,25
+Feed back reviewed alerts,30,0.0,0,100,108,90,53,5,5,59,25,26,23
+Feed back reviewed alerts,30,0.0,0,100,109,75,45,5,4,41,14,29,27
+Feed back reviewed alerts,30,0.0,0,100,110,77,48,6,6,42,16,29,26
+Feed back reviewed alerts,30,0.0,0,100,111,73,49,5,4,47,25,21,20
+Feed back reviewed alerts,30,0.0,0,100,112,73,48,7,7,46,23,20,18
+Feed back reviewed alerts,30,0.0,0,100,113,76,44,5,5,49,20,22,19
+Feed back reviewed alerts,30,0.0,0,100,114,72,44,11,11,44,17,17,16
+Feed back reviewed alerts,30,0.0,0,100,115,88,60,6,6,50,26,32,28
+Feed back reviewed alerts,30,0.0,0,100,116,93,49,4,3,61,21,28,25
+Feed back reviewed alerts,30,0.0,0,100,117,88,53,3,3,62,29,23,21
+Feed back reviewed alerts,30,0.0,0,100,118,84,57,1,1,48,26,35,30
+Feed back reviewed alerts,30,0.0,0,100,119,73,50,2,2,42,22,29,26
+Feed back reviewed alerts,30,0.0,0,100,120,90,66,7,6,56,36,27,24
+Feed back reviewed alerts,30,0.0,0,100,121,82,57,11,11,40,19,31,27
+Feed back reviewed alerts,30,0.0,0,100,122,85,59,3,3,52,29,30,27
+Feed back reviewed alerts,30,0.0,0,100,123,110,63,7,7,71,27,32,29
+Feed back reviewed alerts,30,0.0,0,100,124,87,68,5,5,49,32,33,31
+Feed back reviewed alerts,30,0.0,0,100,125,85,58,4,4,52,27,29,27
+Feed back + probe terminals,30,0.0,0,100,105,108,61,7,5,62,22,39,34
+Feed back + probe terminals,30,0.0,0,100,106,105,61,6,4,65,31,34,26
+Feed back + probe terminals,30,0.0,0,100,107,88,47,3,3,57,21,28,23
+Feed back + probe terminals,30,0.0,0,100,108,90,53,5,4,59,27,26,22
+Feed back + probe terminals,30,0.0,0,100,109,75,48,5,4,41,17,29,27
+Feed back + probe terminals,30,0.0,0,100,110,77,50,6,6,42,18,29,26
+Feed back + probe terminals,30,0.0,0,100,111,73,51,5,4,47,27,21,20
+Feed back + probe terminals,30,0.0,0,100,112,73,49,7,7,46,24,20,18
+Feed back + probe terminals,30,0.0,0,100,113,76,44,5,5,49,20,22,19
+Feed back + probe terminals,30,0.0,0,100,114,72,42,11,11,44,15,17,16
+Feed back + probe terminals,30,0.0,0,100,115,88,59,6,5,50,26,32,28
+Feed back + probe terminals,30,0.0,0,100,116,93,51,4,3,61,23,28,25
+Feed back + probe terminals,30,0.0,0,100,117,88,54,3,3,62,30,23,21
+Feed back + probe terminals,30,0.0,0,100,118,84,56,1,1,48,26,35,29
+Feed back + probe terminals,30,0.0,0,100,119,73,49,2,2,42,22,29,25
+Feed back + probe terminals,30,0.0,0,100,120,90,65,7,6,56,34,27,25
+Feed back + probe terminals,30,0.0,0,100,121,82,56,11,11,40,19,31,26
+Feed back + probe terminals,30,0.0,0,100,122,85,57,3,3,52,28,30,26
+Feed back + probe terminals,30,0.0,0,100,123,110,60,7,7,71,25,32,28
+Feed back + probe terminals,30,0.0,0,100,124,87,67,5,5,49,31,33,31
+Feed back + probe terminals,30,0.0,0,100,125,85,58,4,4,52,27,29,27
+Diagnostic: perfect training labels,30,0.0,0,100,105,108,56,7,5,62,16,39,35
+Diagnostic: perfect training labels,30,0.0,0,100,106,105,58,6,6,65,28,34,24
+Diagnostic: perfect training labels,30,0.0,0,100,107,88,46,3,2,57,23,28,21
+Diagnostic: perfect training labels,30,0.0,0,100,108,90,48,5,4,59,22,26,22
+Diagnostic: perfect training labels,30,0.0,0,100,109,75,45,5,5,41,14,29,26
+Diagnostic: perfect training labels,30,0.0,0,100,110,77,43,6,5,42,13,29,25
+Diagnostic: perfect training labels,30,0.0,0,100,111,73,47,5,4,47,23,21,20
+Diagnostic: perfect training labels,30,0.0,0,100,112,73,42,7,7,46,20,20,15
+Diagnostic: perfect training labels,30,0.0,0,100,113,76,44,5,5,49,20,22,19
+Diagnostic: perfect training labels,30,0.0,0,100,114,72,40,11,11,44,15,17,14
+Diagnostic: perfect training labels,30,0.0,0,100,115,88,52,6,6,50,19,32,27
+Diagnostic: perfect training labels,30,0.0,0,100,116,93,43,4,4,61,16,28,23
+Diagnostic: perfect training labels,30,0.0,0,100,117,88,53,3,3,62,28,23,22
+Diagnostic: perfect training labels,30,0.0,0,100,118,84,53,1,1,48,24,35,28
+Diagnostic: perfect training labels,30,0.0,0,100,119,73,45,2,2,42,22,29,21
+Diagnostic: perfect training labels,30,0.0,0,100,120,90,59,7,6,56,31,27,22
+Diagnostic: perfect training labels,30,0.0,0,100,121,82,52,11,9,40,18,31,25
+Diagnostic: perfect training labels,30,0.0,0,100,122,85,51,3,3,52,22,30,26
+Diagnostic: perfect training labels,30,0.0,0,100,123,110,59,7,5,71,27,32,27
+Diagnostic: perfect training labels,30,0.0,0,100,124,87,56,5,5,49,24,33,27
+Diagnostic: perfect training labels,30,0.0,0,100,125,85,51,4,3,52,22,29,26
+Diagnostic: perfect history features,30,0.0,0,100,105,108,92,7,5,62,55,39,32
+Diagnostic: perfect history features,30,0.0,0,100,106,105,85,6,3,65,60,34,22
+Diagnostic: perfect history features,30,0.0,0,100,107,88,77,3,1,57,54,28,22
+Diagnostic: perfect history features,30,0.0,0,100,108,90,83,5,5,59,56,26,22
+Diagnostic: perfect history features,30,0.0,0,100,109,75,67,5,4,41,38,29,25
+Diagnostic: perfect history features,30,0.0,0,100,110,77,69,6,6,42,40,29,23
+Diagnostic: perfect history features,30,0.0,0,100,111,73,68,5,4,47,43,21,21
+Diagnostic: perfect history features,30,0.0,0,100,112,73,64,7,7,46,39,20,18
+Diagnostic: perfect history features,30,0.0,0,100,113,76,71,5,5,49,46,22,20
+Diagnostic: perfect history features,30,0.0,0,100,114,72,63,11,11,44,37,17,15
+Diagnostic: perfect history features,30,0.0,0,100,115,88,80,6,5,50,47,32,28
+Diagnostic: perfect history features,30,0.0,0,100,116,93,81,4,2,61,57,28,22
+Diagnostic: perfect history features,30,0.0,0,100,117,88,76,3,3,62,53,23,20
+Diagnostic: perfect history features,30,0.0,0,100,118,84,70,1,1,48,45,35,24
+Diagnostic: perfect history features,30,0.0,0,100,119,73,61,2,2,42,38,29,21
+Diagnostic: perfect history features,30,0.0,0,100,120,90,79,7,5,56,52,27,22
+Diagnostic: perfect history features,30,0.0,0,100,121,82,73,11,11,40,36,31,26
+Diagnostic: perfect history features,30,0.0,0,100,122,85,74,3,2,52,47,30,25
+Diagnostic: perfect history features,30,0.0,0,100,123,110,89,7,4,71,59,32,26
+Diagnostic: perfect history features,30,0.0,0,100,124,87,80,5,5,49,46,33,29
+Diagnostic: perfect history features,30,0.0,0,100,125,85,79,4,3,52,49,29,27
+Ignore the delay,60,0.0,0,100,105,108,46,7,4,62,9,39,33
+Ignore the delay,60,0.0,0,100,106,105,46,6,4,65,18,34,24
+Ignore the delay,60,0.0,0,100,107,88,32,3,2,57,10,28,20
+Ignore the delay,60,0.0,0,100,108,90,37,5,5,59,11,26,21
+Ignore the delay,60,0.0,0,100,109,75,38,5,5,41,8,29,25
+Ignore the delay,60,0.0,0,100,110,77,39,6,6,42,9,29,24
+Ignore the delay,60,0.0,0,100,111,73,37,5,4,47,13,21,20
+Ignore the delay,60,0.0,0,100,112,73,32,7,6,46,13,20,13
+Ignore the delay,60,0.0,0,100,113,76,35,5,5,49,14,22,16
+Ignore the delay,60,0.0,0,100,114,72,32,11,10,44,8,17,14
+Ignore the delay,60,0.0,0,100,115,88,50,6,5,50,18,32,27
+Ignore the delay,60,0.0,0,100,116,93,39,4,3,61,14,28,22
+Ignore the delay,60,0.0,0,100,117,88,38,3,3,62,15,23,20
+Ignore the delay,60,0.0,0,100,118,84,35,1,1,48,10,35,24
+Ignore the delay,60,0.0,0,100,119,73,31,2,2,42,11,29,18
+Ignore the delay,60,0.0,0,100,120,90,37,7,6,56,8,27,23
+Ignore the delay,60,0.0,0,100,121,82,40,11,9,40,7,31,24
+Ignore the delay,60,0.0,0,100,122,85,39,3,2,52,11,30,26
+Ignore the delay,60,0.0,0,100,123,110,39,7,4,71,9,32,26
+Ignore the delay,60,0.0,0,100,124,87,39,5,4,49,8,33,27
+Ignore the delay,60,0.0,0,100,125,85,36,4,3,52,9,29,24
+Wait for labels,60,0.0,0,100,105,108,45,7,5,62,8,39,32
+Wait for labels,60,0.0,0,100,106,105,43,6,5,65,14,34,24
+Wait for labels,60,0.0,0,100,107,88,32,3,2,57,9,28,21
+Wait for labels,60,0.0,0,100,108,90,30,5,4,59,6,26,20
+Wait for labels,60,0.0,0,100,109,75,37,5,5,41,7,29,25
+Wait for labels,60,0.0,0,100,110,77,40,6,5,42,11,29,24
+Wait for labels,60,0.0,0,100,111,73,33,5,4,47,10,21,19
+Wait for labels,60,0.0,0,100,112,73,30,7,6,46,10,20,14
+Wait for labels,60,0.0,0,100,113,76,27,5,5,49,5,22,17
+Wait for labels,60,0.0,0,100,114,72,27,11,8,44,6,17,13
+Wait for labels,60,0.0,0,100,115,88,47,6,5,50,15,32,27
+Wait for labels,60,0.0,0,100,116,93,35,4,2,61,11,28,22
+Wait for labels,60,0.0,0,100,117,88,33,3,1,62,10,23,22
+Wait for labels,60,0.0,0,100,118,84,32,1,1,48,6,35,25
+Wait for labels,60,0.0,0,100,119,73,26,2,2,42,6,29,18
+Wait for labels,60,0.0,0,100,120,90,37,7,5,56,8,27,24
+Wait for labels,60,0.0,0,100,121,82,37,11,7,40,6,31,24
+Wait for labels,60,0.0,0,100,122,85,35,3,3,52,6,30,26
+Wait for labels,60,0.0,0,100,123,110,38,7,5,71,9,32,24
+Wait for labels,60,0.0,0,100,124,87,40,5,4,49,10,33,26
+Wait for labels,60,0.0,0,100,125,85,37,4,4,52,11,29,22
+Correct for missing labels,60,0.0,0,100,105,108,47,7,5,62,9,39,33
+Correct for missing labels,60,0.0,0,100,106,105,48,6,5,65,19,34,24
+Correct for missing labels,60,0.0,0,100,107,88,34,3,3,57,12,28,19
+Correct for missing labels,60,0.0,0,100,108,90,36,5,5,59,11,26,20
+Correct for missing labels,60,0.0,0,100,109,75,37,5,3,41,9,29,25
+Correct for missing labels,60,0.0,0,100,110,77,41,6,5,42,13,29,23
+Correct for missing labels,60,0.0,0,100,111,73,37,5,4,47,14,21,19
+Correct for missing labels,60,0.0,0,100,112,73,34,7,7,46,13,20,14
+Correct for missing labels,60,0.0,0,100,113,76,33,5,5,49,12,22,16
+Correct for missing labels,60,0.0,0,100,114,72,31,11,10,44,7,17,14
+Correct for missing labels,60,0.0,0,100,115,88,48,6,4,50,17,32,27
+Correct for missing labels,60,0.0,0,100,116,93,36,4,2,61,13,28,21
+Correct for missing labels,60,0.0,0,100,117,88,39,3,2,62,16,23,21
+Correct for missing labels,60,0.0,0,100,118,84,33,1,1,48,9,35,23
+Correct for missing labels,60,0.0,0,100,119,73,31,2,2,42,11,29,18
+Correct for missing labels,60,0.0,0,100,120,90,41,7,7,56,11,27,23
+Correct for missing labels,60,0.0,0,100,121,82,37,11,8,40,5,31,24
+Correct for missing labels,60,0.0,0,100,122,85,38,3,3,52,11,30,24
+Correct for missing labels,60,0.0,0,100,123,110,38,7,5,71,8,32,25
+Correct for missing labels,60,0.0,0,100,124,87,45,5,5,49,13,33,27
+Correct for missing labels,60,0.0,0,100,125,85,42,4,3,52,16,29,23
+Feed back reviewed alerts,60,0.0,0,100,105,108,53,7,6,62,12,39,35
+Feed back reviewed alerts,60,0.0,0,100,106,105,51,6,5,65,19,34,27
+Feed back reviewed alerts,60,0.0,0,100,107,88,35,3,3,57,9,28,23
+Feed back reviewed alerts,60,0.0,0,100,108,90,40,5,5,59,13,26,22
+Feed back reviewed alerts,60,0.0,0,100,109,75,42,5,5,41,10,29,27
+Feed back reviewed alerts,60,0.0,0,100,110,77,41,6,5,42,11,29,25
+Feed back reviewed alerts,60,0.0,0,100,111,73,34,5,4,47,10,21,20
+Feed back reviewed alerts,60,0.0,0,100,112,73,37,7,7,46,12,20,18
+Feed back reviewed alerts,60,0.0,0,100,113,76,35,5,5,49,10,22,20
+Feed back reviewed alerts,60,0.0,0,100,114,72,38,11,11,44,11,17,16
+Feed back reviewed alerts,60,0.0,0,100,115,88,54,6,6,50,20,32,28
+Feed back reviewed alerts,60,0.0,0,100,116,93,48,4,2,61,22,28,24
+Feed back reviewed alerts,60,0.0,0,100,117,88,43,3,2,62,20,23,21
+Feed back reviewed alerts,60,0.0,0,100,118,84,48,1,1,48,19,35,28
+Feed back reviewed alerts,60,0.0,0,100,119,73,39,2,2,42,14,29,23
+Feed back reviewed alerts,60,0.0,0,100,120,90,45,7,7,56,13,27,25
+Feed back reviewed alerts,60,0.0,0,100,121,82,48,11,11,40,10,31,27
+Feed back reviewed alerts,60,0.0,0,100,122,85,46,3,2,52,17,30,27
+Feed back reviewed alerts,60,0.0,0,100,123,110,50,7,7,71,14,32,29
+Feed back reviewed alerts,60,0.0,0,100,124,87,50,5,5,49,14,33,31
+Feed back reviewed alerts,60,0.0,0,100,125,85,47,4,4,52,16,29,27
+Feed back + probe terminals,60,0.0,0,100,105,108,51,7,4,62,13,39,34
+Feed back + probe terminals,60,0.0,0,100,106,105,56,6,5,65,25,34,26
+Feed back + probe terminals,60,0.0,0,100,107,88,39,3,3,57,13,28,23
+Feed back + probe terminals,60,0.0,0,100,108,90,41,5,5,59,14,26,22
+Feed back + probe terminals,60,0.0,0,100,109,75,42,5,3,41,12,29,27
+Feed back + probe terminals,60,0.0,0,100,110,77,45,6,5,42,14,29,26
+Feed back + probe terminals,60,0.0,0,100,111,73,36,5,4,47,12,21,20
+Feed back + probe terminals,60,0.0,0,100,112,73,42,7,7,46,17,20,18
+Feed back + probe terminals,60,0.0,0,100,113,76,39,5,5,49,14,22,20
+Feed back + probe terminals,60,0.0,0,100,114,72,38,11,11,44,11,17,16
+Feed back + probe terminals,60,0.0,0,100,115,88,52,6,5,50,19,32,28
+Feed back + probe terminals,60,0.0,0,100,116,93,48,4,2,61,22,28,24
+Feed back + probe terminals,60,0.0,0,100,117,88,44,3,1,62,22,23,21
+Feed back + probe terminals,60,0.0,0,100,118,84,48,1,1,48,17,35,30
+Feed back + probe terminals,60,0.0,0,100,119,73,40,2,2,42,14,29,24
+Feed back + probe terminals,60,0.0,0,100,120,90,43,7,6,56,13,27,24
+Feed back + probe terminals,60,0.0,0,100,121,82,48,11,11,40,10,31,27
+Feed back + probe terminals,60,0.0,0,100,122,85,47,3,3,52,17,30,27
+Feed back + probe terminals,60,0.0,0,100,123,110,50,7,6,71,16,32,28
+Feed back + probe terminals,60,0.0,0,100,124,87,50,5,4,49,15,33,31
+Feed back + probe terminals,60,0.0,0,100,125,85,50,4,4,52,19,29,27
+Diagnostic: perfect training labels,60,0.0,0,100,105,108,52,7,5,62,12,39,35
+Diagnostic: perfect training labels,60,0.0,0,100,106,105,44,6,6,65,14,34,24
+Diagnostic: perfect training labels,60,0.0,0,100,107,88,31,3,2,57,9,28,20
+Diagnostic: perfect training labels,60,0.0,0,100,108,90,39,5,4,59,13,26,22
+Diagnostic: perfect training labels,60,0.0,0,100,109,75,39,5,4,41,9,29,26
+Diagnostic: perfect training labels,60,0.0,0,100,110,77,41,6,5,42,11,29,25
+Diagnostic: perfect training labels,60,0.0,0,100,111,73,36,5,4,47,12,21,20
+Diagnostic: perfect training labels,60,0.0,0,100,112,73,36,7,7,46,14,20,15
+Diagnostic: perfect training labels,60,0.0,0,100,113,76,38,5,5,49,14,22,19
+Diagnostic: perfect training labels,60,0.0,0,100,114,72,36,11,11,44,11,17,14
+Diagnostic: perfect training labels,60,0.0,0,100,115,88,49,6,6,50,16,32,27
+Diagnostic: perfect training labels,60,0.0,0,100,116,93,38,4,4,61,11,28,23
+Diagnostic: perfect training labels,60,0.0,0,100,117,88,39,3,3,62,14,23,22
+Diagnostic: perfect training labels,60,0.0,0,100,118,84,36,1,1,48,8,35,27
+Diagnostic: perfect training labels,60,0.0,0,100,119,73,33,2,2,42,12,29,19
+Diagnostic: perfect training labels,60,0.0,0,100,120,90,41,7,7,56,11,27,23
+Diagnostic: perfect training labels,60,0.0,0,100,121,82,40,11,10,40,6,31,24
+Diagnostic: perfect training labels,60,0.0,0,100,122,85,39,3,3,52,10,30,26
+Diagnostic: perfect training labels,60,0.0,0,100,123,110,41,7,6,71,8,32,27
+Diagnostic: perfect training labels,60,0.0,0,100,124,87,42,5,5,49,10,33,27
+Diagnostic: perfect training labels,60,0.0,0,100,125,85,33,4,3,52,4,29,26
+Diagnostic: perfect history features,60,0.0,0,100,105,108,93,7,5,62,54,39,34
+Diagnostic: perfect history features,60,0.0,0,100,106,105,84,6,3,65,59,34,22
+Diagnostic: perfect history features,60,0.0,0,100,107,88,76,3,1,57,51,28,24
+Diagnostic: perfect history features,60,0.0,0,100,108,90,83,5,5,59,56,26,22
+Diagnostic: perfect history features,60,0.0,0,100,109,75,67,5,4,41,37,29,26
+Diagnostic: perfect history features,60,0.0,0,100,110,77,69,6,6,42,40,29,23
+Diagnostic: perfect history features,60,0.0,0,100,111,73,67,5,4,47,43,21,20
+Diagnostic: perfect history features,60,0.0,0,100,112,73,64,7,7,46,39,20,18
+Diagnostic: perfect history features,60,0.0,0,100,113,76,68,5,5,49,44,22,19
+Diagnostic: perfect history features,60,0.0,0,100,114,72,62,11,11,44,36,17,15
+Diagnostic: perfect history features,60,0.0,0,100,115,88,82,6,6,50,48,32,28
+Diagnostic: perfect history features,60,0.0,0,100,116,93,81,4,3,61,58,28,20
+Diagnostic: perfect history features,60,0.0,0,100,117,88,75,3,2,62,53,23,20
+Diagnostic: perfect history features,60,0.0,0,100,118,84,75,1,1,48,46,35,28
+Diagnostic: perfect history features,60,0.0,0,100,119,73,62,2,2,42,38,29,22
+Diagnostic: perfect history features,60,0.0,0,100,120,90,82,7,5,56,53,27,24
+Diagnostic: perfect history features,60,0.0,0,100,121,82,72,11,11,40,36,31,25
+Diagnostic: perfect history features,60,0.0,0,100,122,85,76,3,2,52,47,30,27
+Diagnostic: perfect history features,60,0.0,0,100,123,110,92,7,6,71,60,32,26
+Diagnostic: perfect history features,60,0.0,0,100,124,87,77,5,3,49,46,33,28
+Diagnostic: perfect history features,60,0.0,0,100,125,85,77,4,3,52,48,29,26

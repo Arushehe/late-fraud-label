@@ -1,0 +1,9 @@
+method,delay_7,delay_30,delay_60
+Instant labels (ceiling),71.0,71.0,71.0
+Ignore the delay,65.1,58.2,52.8
+Wait for labels,65.7,60.0,54.7
+Correct for missing labels,65.7,60.8,57.2
+Feed back reviewed alerts,66.4,62.3,59.5
+Feed back + correct,66.2,62.1,59.3
+Diagnostic: perfect training labels,66.3,62.7,60.5
+Diagnostic: perfect history features,70.4,68.8,66.4
